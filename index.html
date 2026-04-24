@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Diyo Aawaj</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body {
+      font-family: Arial;
+      margin: 0;
+      background: #eef1f5;
+    }
+
+    header {
+      background: #b30000;
+      color: white;
+      padding: 15px;
+      text-align: center;
+    }
+
+    nav {
+      background: #111;
+      padding: 10px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 10px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      padding: 20px;
+    }
+
+    .main {
+      flex: 70%;
+      padding: 10px;
+    }
+
+    .sidebar {
+      flex: 30%;
+      padding: 10px;
+    }
+
+    .card {
+      background: white;
+      margin-bottom: 15px;
+      padding: 15px;
+      border-radius: 5px;
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 5px;
+    }
+
+    .headline {
+      font-size: 22px;
+      font-weight: bold;
+    }
+
+    .sidebar h3 {
+      border-bottom: 2px solid #b30000;
+      padding-bottom: 5px;
+    }
+
+    footer {
+      background: #000;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      margin-top: 20px;
+    }
+
+    @media(max-width: 768px){
+      .container {
+        flex-direction: column;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Diyo Aawaj</h1>
+  <p>Your Trusted News Source</p>
+</header>
+
+<nav>
+  <a href="#">Home</a>
+  <a href="#">Politics</a>
+  <a href="#">Local</a>
+  <a href="#">Education</a>
+  <a href="#">Contact</a>
+</nav>
+
+<div class="container">
+
+  <div class="main">
+
+    <div class="card">
+      <img src="https://via.placeholder.com/800x400">
+      <p class="headline">Breaking: Major Event Happening Now</p>
+      <p>Write your main breaking news here. This section grabs attention.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://via.placeholder.com/800x400">
+      <p class="headline">Second Important News</p>
+      <p>More detailed news content goes here.</p>
+    </div>
+
+  </div>
+
+  <div class="sidebar">
+
+    <div class="card">
+      <h3>Latest News</h3>
+      <p>✔ News headline 1</p>
+      <p>✔ News headline 2</p>
+      <p>✔ News headline 3</p>
+    </div>
+
+    <div class="card">
+      <h3>Trending</h3>
+      <p>🔥 Trending topic 1</p>
+      <p>🔥 Trending topic 2</p>
+    </div>
+
+  </div>
+
+</div>
+
+<footer>
+  <p>© 2026 Diyo Aawaj | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
